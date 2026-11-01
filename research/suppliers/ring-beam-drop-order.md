@@ -4,7 +4,7 @@
 
 **Already covered elsewhere:**
 - **Pit drop** (`comms/quotes/jewson-single-drop-order.md`, quote 3777/1649640): starter track, 60mm XPS, rodent mesh, SPAX 6 × 100 / 6 × 140mm, DPC roll. Any DPC pads under the ring beam come from that roll.
-- **No More Digging:** 10mm packers, beam-to-plate angle brackets (received). Their 6 × 50mm screws are Pozidriv: replaced by SPAX SXSS6008 (§1).
+- **No More Digging:** beam-to-plate angle brackets (received). **Not the 10mm packers** (user, 1 Nov 2026): see §3. Their 6 × 50mm screws are Pozidriv: replaced by SPAX SXSS6008 (§1).
 - **New Forest SIPs:** sole plate DPC, sole plate, M12 anchors.
 - **Week 3 sub-deck** (Caberdek, D4 glue, WIROX screws): separate order, `comms/Jewson_Materials_List.csv`.
 
@@ -45,6 +45,7 @@ The supplier choice is still open (MASTER_PLAN §1.2). Order early: this is the 
 | Item | Qty | Source | Price | Use |
 | :--- | ---: | :--- | ---: | :--- |
 | Simpson Strong-Tie face-fix hanger 47 × 102mm (SAE250/47/2), 10-pack | 6 packs (52 used + 8 spare) | **Screwfix Newport** 872TJ (£27.99 inc VAT per pack). **Received 30 Oct 2026** | £139.95 | Inner joist lines. Check it is the SAE heavy-duty type, never a taller hanger |
+| **Broadfix plastic flat packers**: Large 101 × 43 × 10mm pack + 1 mixed tub of 1–6mm (28 × 100mm), e.g. Toolstation 78864 | 1 pack + 1 tub | **Screwfix / Toolstation Newport** (Large: Screwfix 55267; price TBC) | ~£40–60 | Beam seat on the 14 plates: ~170 × 100mm per screw, stacked to each measured gap after the beam is set on wedges (WORKPLAN Weekend 2). Buy before Weekend 2; top up once the gaps are known |
 | A2 stainless angle bracket 25 × 41mm, 3mm (SSWAB41) | ~200 | [GS Products](https://www.gsproducts.co.uk/25mm-stainless-steel-angle-bracket/) (£1.36–1.63 each) | ~£272–326 + postage | PIR support. Ask for a bulk price |
 | Soudal Flexible Expanding Foam, gun grade 750ml | 7 | **Toolstation Newport** 69089 | ~£84.49 | 6 for the PIR edges + 1 for the lower XPS strip |
 | | | | **~£497–552** | |

@@ -5,7 +5,7 @@
 **Not on this list:**
 - **Joists, hangers, straps and deck-edge brackets:** see the main foundation list, `comms/Jewson_Materials_List.csv`.
 - **Polymeric DPC, sole plate and M12 anchors:** New Forest SIPs supply and fit these.
-- **10mm packers:** these come from No More Digging with the RADIX PRO top plates.
+- **10mm packers:** not supplied by No More Digging (user, 1 Nov 2026); sourced separately, see `ring-beam-drop-order.md` §3.
 
 **Prices:** web list prices read on 18 Oct 2026, **ex VAT**. Both sites also show the inc-VAT price: Jewson in its page data, Sydenhams beside the ex-VAT price. Trade-account discounts, Isle of Wight delivery and island surcharges are not included. Jewson prices come from the product page data, which is used for a default location, so confirm them at the Newport branch. Confidence 3/5.
 
@@ -23,7 +23,7 @@
 | **Internal Beam End Screws** | 8.0 × 160mm fully threaded structural screws, countersunk, T40, ETA for inclined main–secondary joints; A4 stainless or C4/C5 coating | 2 per beam end at 45° from the beam top, 55mm back from the end | Hang the internal beams off the ring beam (replace the T-halvings) | 10 (8 + 2 spare) |
 | **End-Grain Preservative** | Ronseal Decking End Grain Protector, 750ml, green | 2 flood coats on every cut and halving face | Restores the treatment at cuts (BS 8417) | 2 × 750ml |
 | **Beam-to-Plate Fixing** | No More Digging angle brackets (supplied, 30 Oct 2026) + SPAX A2 6 × 80mm washer-head T30 (Jewson SXSS6008); the supplied 6 × 50mm screws are Pozidriv | Horizontal leg bolted to the 220mm plate, upright leg screwed to the beam side | Holds the beam down and in line on the screws | 1 bracket per screw (14) |
-| **Steel Packers** | 10mm galvanised or stainless shim plates, full plate seat | Between plate and beam, drilled to match the plate holes | Lift the beam underside to -125mm | 14 + spares (from No More Digging) |
+| **Steel Packers** | 10mm galvanised or stainless shim plates, full plate seat | Between plate and beam, drilled to match the plate holes | Lift the beam underside to -125mm | Broadfix plastic flat packers stacked to each measured gap, ~170 × 100mm per screw (not from No More Digging; steel plate dropped, 1 Nov 2026) |
 
 ## 2. Price Comparison (ex VAT, 18 Oct 2026)
 
