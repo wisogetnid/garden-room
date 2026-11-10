@@ -51,4 +51,4 @@
 2. **Neither merchant stocks the structural screws.** The 8 × 140mm lamination screws and 8 × 100mm corner screws still come from SPAX UK or Timber Fixings, as already planned.
 3. **The end-grain preservative is cheaper at Jewson** (£15.64 vs £19.49) and can go on the same order as the timber.
 4. **Coach screws not needed (30 Oct 2026):** No More Digging supplied angle brackets and 6 × 50mm self-drilling screws for the beam-to-plate fixing. The Sydenhams coach screw lines in §2 are kept for reference only.
-5. **Treatment class:** neither site states UC3. Jewson PAJT4712 is UC2, and Sydenhams' page gives no use class. The UC2 vs UC3 question for the engineer (MASTER_PLAN §1.2) is unchanged.
+5. **Treatment class:** neither site states UC3. Jewson PAJT4712 is UC2, and Sydenhams' page gives no use class. **Closed 4 Nov 2026:** the user keeps UC2 on cost (MASTER_PLAN §1.2).

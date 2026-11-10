@@ -4,6 +4,8 @@
 **Persona:** @strategist / @architect
 **Trigger:** The triple-glazed window quotes alone came to **~£10k**, which is over budget. The user switched to **double glazing** and asked for the thermal, acoustic and price impact of each opening. This document is the **current adopted specification**, and it is mirrored in `plans/MASTER_PLAN.md` §2.7, §7.1 and §7.2. Superseded options are listed in §11 for traceability only.
 
+> **Update 10 Nov 2026:** the **North clerestory is removed** (user decision; the North wall carries the AC indoor head). Now 3 clerestories (S ×1, E ×2, 1.35m²). The figures below still assume 4; MASTER_PLAN §2.7 and §7.2 carry the current numbers.
+
 ---
 
 ## 0. Adopted Specification (Summary)

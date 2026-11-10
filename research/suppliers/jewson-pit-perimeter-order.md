@@ -149,7 +149,7 @@ Source PDFs: `comms/quotes/K8 document Quotation-00447205.pdf` (Drop 1) and `com
 | Raptor tarpaulin 10 × 4m RAP00611 | 1 | £38.57 |
 | Ronseal Decking End Grain Protector 750ml LDR37334 | 1 | £14.10 |
 | Galvanised welded mesh 6m roll 36" × ¼" × 23g (special order, no returns) | 2 | £49.32 |
-| Kingspan GreenGuard GG300 rebated 60mm 600 × 1250mm (special order, no returns) | 8 | £166.16 |
+| Kingspan GreenGuard GG300 rebated 60mm 600 × 1250mm (special order, no returns) | ~~8~~ **7** (1 pack; sold in packs of 7 only, user 7 Nov 2026) | ~~£166.16~~ ~£145.39 (24 Oct price for 7) |
 | 60mm aluminium EWI base rail 2.5m, **no drip bead** (special order) | 7 | £97.16 |
 | Fuel surcharge | 1 | £5.00 |
 

@@ -2103,3 +2103,53 @@
 - **Sources:** island fabricator cut-to-size (Wight Fabrications, Shorwell: unconfirmed), or The Metal Store 3m 100 × 10mm 304 flat bar, £165 ex VAT, cut on site. First Fence pre-galvanised 100 × 100 shims (max 5mm, stack 2) are dearer and need 4 per screw.
 - `ring-beam-drop-order.md` §3 and `ring-beam-material-list.md` updated.
 - **Update (user):** plastic packers instead of steel plate. Beam is assembled and set on wedges at -125mm first, then each gap is measured (both plate ends) and packed with Broadfix: 6 stacks per screw (~170 × 100mm), max 3 pieces per stack. Buy 1 pack Broadfix Large 10mm + 1 mixed 1–6mm tub before Weekend 2. WORKPLAN Weekend 2 and `ring-beam-drop-order.md` §3 updated.
+
+## 2026-11-02 — NFS sign-off pack v2: dMVHR core closed (@architect → @foreman)
+- **Pack checked** (`comms/nfs/1292-…Sign off Pack v2.pdf`, rev 2, 30.10.26): footprint, wall heights, 120mm oversail, West openings (1010 × 1010 at 1120–2130, door 1010 × 2130 from 0mm), lintel band and 610mm roof panels match the deferred list.
+- **dMVHR core (user):** **Ø280mm, cut on site by New Forest SIPs**, centre 2462mm / +1471mm in the central 706mm East pier. The nearest splines are at the clerestory jambs, 353mm from the centre (213mm clear of the hole edge). Closes the spline risk flag. Edges now +1611 / +1331mm; annulus ~15mm per side; the 1° fall is taken in the annulus.
+- Updated: MASTER_PLAN §1.0a (East clerestory + dMVHR rows), §4.2 pipe row, §4.2.1 core/edges/horizontal/spline; WORKPLAN Phase 5 summary, Week 4 NFS targets + handover check, Week 6 wood fibre circle (280mm), Week 7 annulus.
+- **NFS drawing comments (same day):** roof fall fixed; roof updated for the 120mm overhangs; West windows and lintels moved up 10mm to keep the 1120mm sill; lintels **2 No. 47 × 97mm C24** fixed together, opening tops at +2130mm; roof splines at 610mm centres, so **610mm roof panels** (meets the engineering spec); sole plate is **47mm** and planing it to +40mm across the door is fine.
+- **Correction:** the dashed line across the door on the v2 West elevation is not a sole plate cut-out. The sole plate runs through and gets planed (risk flag closed on that basis).
+- **v2 sync done:** MASTER_PLAN §1.0a schedule (West 1010 × 1010 / door 1010 × 2130 to +2130mm, head zone 143.5mm; clerestories 1510 × 310 at 1737–2047mm, head zone 169.7mm East / ~185–211mm N/S; lintel note; frame targets ~990 × 990, ~1490 × 290, door ≤ ~990 × ~2075mm), §2.5 roof panels 610mm, §2.5.2 opening heads, §2.7 glazing table, West pier layout 476 / 471 / 471 / 476, threshold flag closed; WORKPLAN Phase 3 summary, Week 4 handover check, Week 7 glazing, datums and threshold.
+- **Still open:** North elevation reads 945 / 1504 / 945 = 3394mm against 949 / 1510 / 949 = 3408mm elsewhere; NFS to correct it. Send IOW Glass the opening sizes and frame targets, and confirm ~800mm clear through the door. HTC glazing areas not re-run (frames ~990 × 990 / ~1490 × 290 are within ~2% of the old nominal sizes). Not NFS-related and still deferred: bug mesh trim moved to Week 6, mesh screws offset from batten lines.
+- **@foreman:** at the NFS handover, check the core against the figures above before the wood fibre goes on.
+
+## 2026-11-02 — Frame tolerance, bug mesh trim to Week 6, mesh screws off batten lines, Hardie clearance closed (@architect → @foreman)
+- **Openings (user):** the v2 openings already include a **10mm fitting tolerance**. Frames are the nominal sizes: 1000 × 1000mm West, 1500 × 300mm clerestories, door ~1000 × ~2080mm. The user sends IOW Glass the measured openings once the SIPs stand. Earlier ~990 / ~1490 frame targets removed.
+- **[OPEN RISK FLAG: fitting gap.]** 10mm over nominal leaves ~5mm per side; §2.7 / Week 7 assume ~10mm jambs, ~15mm door head and 10–12mm round uPVC frames. Agree the gap with IOW Glass when the measured openings are sent (MASTER_PLAN §1.0a).
+- **Bug mesh trim → Week 6 (user):** fitted straight after the Tyvek on each face. West screwed at ~+35mm / 300mm (clamps the rodent mesh top strip at once); South/East/North screwed at ~-75mm / ~600mm into the ring beam until the Week 8 battens clamp it. ~26 more SPAX A2 6 × 100mm (SXSS6010), so ~60 in Week 6 in total, all from the second box.
+- **Mesh screws off batten lines (user):** in Weekend 2, mark the batten lines (400mm centres from each outer corner) on the lower XPS; every rodent mesh and trim screw stays ≥50mm to the side of a line. Battens in Week 8 go on those lines.
+- **James Hardie technical (2 Nov 2026):** 150mm minimum to soft ground (soil, grass); 50mm minimum to hard surfaces (paving, driveways, decking). West +25mm over the -25mm decking slats complies, so the risk flag is closed and the +125mm fallback is dropped. South/East/North -100mm sit ~200mm over the trench floor. Keep the West margin beyond the slats hard (gravel/paving), never turf or soil.
+- Updated: MASTER_PLAN §1.0a frames + gap flag, §1.1 mesh row, §2.3B clearance rule, §2.3C rows 6–7, §2.7 glazing table; WORKPLAN Phase 3 summary, Weekend 2 mesh step 3, Week 6 top strip steps 3/4/6 + new bug mesh trim step, Week 7 glazing, Week 8 battens.
+- **North elevation:** user emailed NFS for the correction (2 Nov 2026). Sign the pack once the revised sheet shows 949 / 1510 / 949 = 3408mm.
+
+## 2026-11-03 — DPC pads under the ring beam (@architect → @foreman)
+- **User decision:** spare DPC from the pit-drop roll goes between the ground screw top plates and the timber.
+- **Detail:** one ~250 × 141mm DPC pad per screw (14), stapled to the beam underside with stainless staples before the beam is set on wedges, trimmed flush with both faces (never proud of the outer face, where the lower XPS bonds). Packing gaps are measured with the pads fitted.
+- **Why:** keeps the timber off the Broadfix packers and the steel plate, where condensation collects in the coastal void. Part of the case for keeping UC2 (PAJT4712). The UC2/UC3 open item stays open until the user decides (UC3 price requested from Jewson, quote 3777/1651794).
+- Updated: MASTER_PLAN §1.2 Heavy Ring Beam row; WORKPLAN Weekend 2 (new "DPC pads under the beam" step before "Set the beam, then pack").
+- **@foreman:** cut the 14 pads from the roll surplus before Weekend 2; check the surplus after the West boarding.
+
+## 2026-11-04 — Revised ring beam drop quote; UC2 kept (@architect → @foreman)
+- **Quote 3777/1651794 (rev 4 Nov):** £939.86 ex VAT. End grain protector 1, nails 7 bags, 32 × Simpson EA664/2 60 × 60 × 40mm angle brackets (deck edge; 2mm, fits the 3mm PIR notch), PIR as **5 × 100mm + 5 × 25mm Recticel Eurothane GP** (125mm not available; RD 4.50 + 1.10 = 5.60 m²K/W vs ~5.68, island delivery solved). SXSS6010 (6 × 100mm) quoted instead of SXSS6008 (6 × 80mm): keep it as the second Week 6 box, still ask for SXSS6008 for the bracket screws.
+- **UC2 kept (user, cost).** MASTER_PLAN §1.2 open item closed; `decisions_log.md` entry added.
+- **Not yet synced:** two-layer PIR (100 on the brackets, 25 on top, end joints staggered ≥300mm, measure the pair, rasp the 25mm top) and the EA664/2 brackets in MASTER_PLAN §1.2 and WORKPLAN Weekend 2; `ring-beam-drop-order.md` prices.
+
+## 2026-11-04 — NFS sign-off pack v3 checked (@architect)
+- **Pack:** `comms/NFS/1292-…Sign off Pack v3.pdf`, rev 3, 3.11.26 (plan, 2 isometrics, 2 elevation sheets).
+- **North elevation fixed:** 949 / 1510 / 949 = 3408mm. The only open item from v2 is closed.
+- **Dimensions checked against MASTER_PLAN §1.0a:** footprint 3408 × 4924mm; West top 2274 (2273.5), East top 2217 (2216.7) and 2342 to the roof top; apex 2399mm (2480 − 80mm PIR, to 1mm); 120mm oversails; West 125 + 351 / 1010 / 471 / 1010 / 471 / 1010 / 351 + 125, sill 1120, door 1010 × 2130; clerestories 1510 × 310 at 1737mm, South/North 949 / 1510 / 949, East 125 + 474 / 1510 / 706 / 1510 / 474 + 125; dMVHR core centre 2462 / 1471mm, radius 140mm. All match.
+- Checked from the PDF text; isometrics checked visually by the user (4 Nov 2026), no issues.
+- **User:** the pack can be signed.
+
+## 2026-11-07 — GG300 XPS: 1 pack of 7 (@librarian → @foreman)
+- Jewson: GG300 only sold in packs of 7 (quote had 8). Reverted to **1 pack (7 boards)**, as MASTER_PLAN §2.3 specifies: 14 strips × 1250mm = 17.5 lm for ~16.9m (two long sides ~4984mm + two short ~3468mm incl. corner returns). 2 packs would leave 7 spare special-order, non-returnable boards (~£145).
+- **@foreman:** margin is only ~0.4–0.6m, less if the rebated ends are sawn off. Plan the cuts before ripping: full strips on the long sides, offcuts on the short sides; foam-seal every butt joint. Keep every offcut for the Week 6 upper pieces.
+
+## 2026-11-10 — North clerestory removed; AC head on the North wall (@architect → @foreman)
+- **User decision:** no North clerestory. The North wall carries the AC indoor head (East half, ~1720–2010mm FFL, air thrown along the East side away from the West bench). Outdoor unit on rubber feet over gravel in the North strip, never bracketed to the wall.
+- **[OPEN RISK FLAG: NFS change after sign-off.]** Pack v3 (approved 4 Nov) still shows the North opening. **User action:** email NFS today asking for the North wall without the opening and a revised North elevation (with spline positions for the AC core). If the panels are already cut, NFS supply a splined SIP infill; no site patch.
+- **Open:** head dimensions and clearances from the chosen unit's manual; outdoor unit distance to the North neighbour's nearest window; send IOW Glass the reduced window count (5).
+- Updated: MASTER_PLAN §1.0a (North row removed + risk flag), §2.5.2 opening heads, §2.7 (five windows, 3 clerestories), §4.1 heat pump row, §4.1a (head position, outdoor unit, dust operating rule), §7.2 (glazing 5.43m², HTC 24.65 W/K, 887.4 kWh, £62.10/yr); WORKPLAN Week 7 AC core and glazing; `glazing_impact_breakdown.md` update note; `decisions_log.md`.
+- **Not updated:** `plans/cad-drawing/elevation-views.svg/.pdf` still show the North clerestory (regenerate from CAD).
+- **@foreman:** in Week 7, mark the AC bracket on the North wall from the revised NFS elevation before coring; no North window to fit.
