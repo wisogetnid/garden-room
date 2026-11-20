@@ -1,6 +1,8 @@
 {
   "env": {
-    "ENABLE_CLAUDEAI_MCP_SERVERS": "false"
+    "ENABLE_CLAUDEAI_MCP_SERVERS": "false",
+    "CLAUDE_CODE_TMPDIR": "/Users/tobiasvogel/repositories/garden-room/.local",
+    "TMPDIR": "/Users/tobiasvogel/repositories/garden-room/.local"
   },
   "skillOverrides": {
     "thinking-partner": "off"

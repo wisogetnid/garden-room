@@ -7,3 +7,5 @@ package-lock.json
 **/*.FCBak
 
 comms/
+
+.local/
