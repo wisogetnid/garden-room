@@ -302,3 +302,89 @@ Same method as §4: fitted Rw = glass Rw − 2 → **37 dB** (was 38). Wall Rw 4
 **If adopted:** MASTER_PLAN §2.7 (D-AC → 4/18Ar/6.8 acoustic lam, glass Rw 39 (−2;−6), Ud ~1.5), §7.1 (area-weighted ~1.43) and §7.2 (glazing 8.42 W/K, HTC 24.84 W/K, 894 kWh, ~£62.60/yr, scenario A) need updating. The WORKPLAN only changes if IOW Glass fits.
 
 **Sources:** quote above; [REHAU TOTAL70 brochure](https://www.rehau.com/downloads/419572/rehau-total70-brochure.pdf) (glass up to 44mm); [Copeland planning doc, REHAU TOTAL70 Uw calc](https://www.copeland.gov.uk/sites/default/files/planning-applications/energy_efficient_windows_millom_u_value.pdf) (1.34 W/m²K, 4/20Ar/4 casement); [BuildHub acoustic DGU thread](https://forum.buildhub.org.uk/topic/42967-acoustic-double-glazing-units) (4/18/6.8 offer; 4/16/6 listed at 39 (−2;−6)); [Smart Systems Alitherm 400 doors (NBS)](https://source.thenbs.com/product/alitherm-400-doors/siQKUbhtnW7nGc5gEFveHF/h6QFf14DcUFFGGMkSr5tPH); [Smart Visoglide Plus (NBL)](https://www.nationalbimlibrary.com/en/smart-systems-ltd/visoglide-plus-patio-doors/?lo=en) (alu systems ~1.5–1.6 W/m²K).
+
+---
+
+## 13. Joedan Proposal vs IOW Glass (17 Nov 2026)
+
+**Source:** `comms/quotes/joedan_windows-door.pdf` (design proposal 17112026, Newport IoW design centre; re-price risk after 30 days). **£4,128.47 ex VAT (£4,954.16 inc)** after a 25% discount. It includes 150mm cills; **fitting and delivery are not stated**.
+**Persona:** @strategist. **Status:** comparison only; MASTER_PLAN unchanged.
+
+### 13.1 What Was Quoted
+
+| Item | Plan (§2.7) | IOW Glass (§12) | Joedan |
+| :--- | :--- | :--- | :--- |
+| Profile | uPVC, Class A, direct-glazed fixed | REHAU TOTAL70, fixed, direct-glazed | **Portofino Sculptured** 70mm uPVC, "fully reinforced (thermal)"; Class A not stated |
+| Clerestories | **3** × fixed, frame 1500 × 300 in a 1510 × 310 opening | 4 × fixed 1500 × 300 (old count) | **4** (old count) × 1460 × 300 frame, from an assumed **1500 × 350** opening; drawn fixed, but the sheet is the casement template ("sash internally glazed", lock type, dog bolts) |
+| West windows | 2 × **fixed** | 2 × fixed 1000 × 1000 | 2 × **top-hung opening casements**, frame 960 × 950, inline espag handles, Extreme 1 locks |
+| Glass | Acoustic lam inner pane, glass Rw ≥ 39 | 4 Low-E / 18 Ar / 6.8 acoustic lam, Rw 39 (−2;−6) | **6mm SN 70/35 toughened / 18 Ar, Swisspacer V / 4mm toughened clear.** No laminate. Solar-control Low-E: LT ~70%, **g ~0.35**, Ug ~1.0 |
+| Door | Alu, thermally broken, half-glazed, 900mm leaf, low threshold, 3D hinges | Alu (Smart Systems), half-glazed, low threshold | **uPVC, fully glazed, opens inwards**, frame 960 × 2028, 70mm PVCu threshold, **2D** hinges, Ultion thumbturn, hinge bolts |
+| Cills | Detail open | Excluded, priced extra | **150mm cills included** on every unit |
+| Fitting gaps | Frames ~10–15mm under the opening | Not stated | 40mm off the width, 50mm off the height (≈ 20mm per jamb) |
+
+**Sizes:** Joedan worked from 1000 × 1000 / 1500 × 350 / 1000 × 2078 openings and 4 clerestories. The SIP openings are **1010 × 1010, 1510 × 310 (×3) and 1010 × 2090 above FFL** (§1.0a). The West windows and door just get slightly bigger frames. **The clerestory doesn't fit:** a 300mm frame plus a clipped-on cill won't go into a 310mm opening. By Joedan's own deduction the frame would be ~260mm, leaving ~130mm of visible glass.
+
+### 13.2 Thermal
+
+Same method as §12.2 (BS EN ISO 10077-1). Joedan: Ug 1.0, ψ 0.035 (Swisspacer V), Uf 1.3 fixed / 1.35 casement / 1.6 door, casement sightline ~115mm. *Confidence 3/5: no Portofino Uf found.*
+
+| Unit | IOW Uw | Joedan Uw | Visible glass (IOW → Joedan) |
+| :--- | :--- | :--- | :--- |
+| Clerestory | 1.50 | 1.38 (1.43 at 260mm high) | 0.233 → 0.226m² (0.173 at 260mm; **0.086 if it has a dummy sash**) |
+| West window | 1.31 | 1.26 casement (1.20 if fixed) | 0.757 → **0.526m²** casement (0.681 if fixed) |
+| Door | ~1.5 | ~1.31 | ~0.65 → ~1.21m² (fully glazed) |
+
+| Scenario | Glazing loss | HTC | Heating |
+| :--- | :--- | :--- | :--- |
+| Plan (all 1.5) | 8.15 W/K | 24.65 W/K | £62.10/yr |
+| IOW calculated | 7.75 W/K | 24.25 W/K | £61.10/yr |
+| **Joedan calculated** | **7.30 W/K** | **23.80 W/K** | **£60.00/yr** |
+| Joedan worse case (1.5 / 1.4 / 1.6) | 8.15 W/K | 24.65 W/K | £62.10/yr |
+
+**Reading:** a wash; Joedan is marginally better (better coating and spacer). The SN 70/35 coating also removes ~40% of the summer solar gain through the glass, but costs ~12% of the daylight. The fully glazed door at g 0.35 lets in about the same peak sun as the half-glazed clear door (~230W vs ~215W).
+
+**Daylight at the workbench:** each West casement admits **~40% less daylight** than the IOW fixed unit (smaller glass × 70% vs ~80% light transmission). With the North clerestory already gone, that's the largest daylight hit in the comparison.
+
+### 13.3 Acoustic
+
+Joedan glass: 6/16–18/4 argon is listed at **Rw 35 (−1;−5)** (calculated, Saint-Gobain). Fitted: 33 dB fixed, ~32 dB opening casement (extra seal line). IOW: 37 fitted.
+
+| Façade | IOW | Joedan | Δ | Window share of sound (Joedan) |
+| :--- | :--- | :--- | :--- | :--- |
+| **East** (2 clerestories), wall 40 / 45 | 39.65 / 43.4 dB | 38.7 / 41.5 dB | **−0.9 / −1.9** | 32% / 59% |
+| **South** (1 clerestory), wall 40 / 45 | 39.75 / 43.8 dB | 39.1 / 42.2 dB | **−0.7 / −1.6** | 24% / 50% |
+| **West** (own house), door Rw 32 | 36.6 dB | 35.3 dB | −1.3 | wall / windows / door 21 / 39 / 40% |
+| East, low frequency (Rw+Ctr, wall ~35) | 34.5 dB | 33.7 dB | −0.8 | 32% |
+
+**Reading:** at the neighbours, Joedan's plain double glazing makes the clerestories a main sound path (a third to over half of what gets through). That's the case MASTER_PLAN §2.7 rules out ("never downgrade to standard glass"). **−1 to −2 dB** is at the edge of audible, not dramatic. The fix is cheap: an **acoustic laminated inner pane on the three clerestories** brings Joedan back to the IOW figures. On the West, the opening casements and the uPVC door matter more than the glass, but that façade faces the house.
+
+### 13.4 "Top-Hung Opening Casement"
+
+A **casement** is a window with an opening sash (a frame within the frame) on hinges. **Top-hung**: the hinges run along the top, and the bottom swings **outwards** from a handle at the bottom, like an awning. The plan has the West windows **fixed** (glass straight in the frame, no sash, never opens).
+
+| | Fixed (plan) | Top-hung opening (Joedan) |
+| :--- | :--- | :--- |
+| Glass / daylight | 0.68–0.76m² | **0.53m²** (sash frame ~50mm wider all round) |
+| Airtightness / sound | No moving seal | Extra gasket line; ~1 dB worse; gaskets age |
+| Coastal durability | No hardware | Espag gearing, hinges and keeps in salt air |
+| External blinds (West) | No conflict | **Clash:** an outward-opening sash can't open with a face-fixed blind down |
+| Outside | Flush | Opened sash projects at ~1.1m above the patio: hip height for anyone walking past |
+| Ventilation | dMVHR only | Purge air for finishing / solvent work and summer evenings, without the interlocked makeup-air damper (§4.2) |
+| Cost | Cheaper | Dearer (sash, hardware) |
+
+**Recommendation:** keep both West windows fixed unless you want purge or summer ventilation. If you do, make **one** of them opening and check the blind type (side-guided screens clash; an awning or a blind fitted inside the reveal doesn't).
+
+### 13.5 Verdict & Questions
+
+**IOW Glass is closer to the spec and ~£680 ex VAT cheaper** (both quote 4 clerestories). Joedan includes the cills and may include fitting: **find out first**, because fitting is worth £900–1,350 inc VAT at IOW's day rate. The IOW estimate (14 days from ~24 Oct) has lapsed; ask for it to be re-confirmed.
+
+**To make Joedan comparable, ask for:**
+1. **3 clerestories**, sized to the **1510 × 310mm** openings; confirm direct-glazed (no dummy sash) and how the cill fits (or no cill on the clerestories).
+2. **Acoustic laminated inner pane** at least on the 3 clerestories (e.g., 6.8 or 8.8mm acoustic PVB), with the declared Rw.
+3. **West windows fixed** (or one opening; see §13.4).
+4. Glass coating: keep SN 70/35 (less summer heat; the external blinds may become optional) or switch to clear soft-coat Low-E (more daylight, keep the blinds). User decision.
+5. **Door:** confirm the clear opening is ≥ ~800mm in a 960mm frame; **low threshold** (not a stepped standard threshold) sitting on the planed sole plate at FFL; **3D-adjustable hinges** (foundation movement); inward vs outward opening (inward swings ~850mm into the workshop's SW corner; outward resists driving rain better and keeps the floor clear); half-glazed with an insulated lower panel if you want the plan's look.
+6. **Fitting and delivery:** included or not; door to suit the 1010 × 2090mm opening.
+7. Profile: BS EN 12608 Class A, replaceable gaskets, Uw per unit.
+
+**Sources:** quote above; [Guardian Glass Digital Selector](https://www.guardianglass.com/content/dam/guardianindustriesholdings/technical-center/europe/architectural/digital-glass-selector/Guardian-Glass-Digital-Selector-EN.pdf) (SN 70/35: 6-16-4 Ar, LT 70%, g 0.35, Ug 1.0); [Saint-Gobain evidence of performance](https://www.saint-gobain-glass.co.uk/wp-content/uploads/techhub/16-003401-PR01%20PB%208-H01-04-EN-01.PDF) (6/16Ar/4 Rw 35 (−1;−5), calculated); [IFT Rosenheim 4/16Ar/4](https://cdn.pressglass.com/wp-content/uploads/2015/05/IFT_Rosenheim_Rw31_4-16Ar-4_en.pdf) (Rw 31 (−2;−5)).

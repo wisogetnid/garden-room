@@ -2153,3 +2153,65 @@
 - Updated: MASTER_PLAN §1.0a (North row removed + risk flag), §2.5.2 opening heads, §2.7 (five windows, 3 clerestories), §4.1 heat pump row, §4.1a (head position, outdoor unit, dust operating rule), §7.2 (glazing 5.43m², HTC 24.65 W/K, 887.4 kWh, £62.10/yr); WORKPLAN Week 7 AC core and glazing; `glazing_impact_breakdown.md` update note; `decisions_log.md`.
 - **Not updated:** `plans/cad-drawing/elevation-views.svg/.pdf` still show the North clerestory (regenerate from CAD).
 - **@foreman:** in Week 7, mark the AC bracket on the North wall from the revised NFS elevation before coring; no North window to fit.
+
+## 2026-11-11 — NFS sign-off pack v4 checked; North wall risk flag closed (@architect → @foreman)
+- **Pack:** `comms/NFS/1292-…Sign off Pack v4.pdf`, rev 4, 11.11.26 (plan, 2 isometrics, 2 elevation sheets).
+- **Change vs v3:** North clerestory (W-06) removed. North wall now three solid panels, **968 / 1220 / 1220mm from the NE outer corner** (= 3408mm): splines at 968 and 2188mm (828 / 2048mm from the East wall Fermacell face). Text diff against v3 shows nothing else changed: footprint, wall heights, oversails, West / South / East openings, dMVHR core (2462 / 1471mm, r140) all as v3. Plan and North elevation checked visually.
+- **Closed:** the "NFS change after sign-off" risk flag of 10 Nov.
+- Updated: MASTER_PLAN §1.0a North wall note, §4.1a AC core position (core ≥100mm off each spline, ≥225mm from the NE corner); WORKPLAN Week 7 AC core.
+- **User action:** sign v4. Still open: head dimensions from the chosen unit's manual; outdoor unit distance to the North neighbour's window; tell IOW Glass five windows; regenerate the CAD elevations.
+- **@foreman:** in Week 7, mark the two North wall splines from the NE outer corner before marking the AC bracket.
+
+## 2026-11-12 — Geotextile West ground lip corrected (@foreman)
+- **User query:** how far out the fabric goes.
+- **Fixed a stale figure:** WORKPLAN Sunday step 5 and MASTER_PLAN §1.1 geotextile row still said the West lip ends "~250mm beyond the ring beam line" (pre-staging, no slope). With the staged West face it runs up the bottom board, up the 45° slope and ~100mm onto the ground: **~470mm beyond the ring beam outer face** (222 + 150 + 100mm), matching the ~460mm West allowance in step 1. East ~430mm (330mm trench + 100mm lip). No change to quantities.
+
+## 2026-11-12 — Geotextile UV exposure in the open trenches (@foreman → @architect)
+- **User query:** the Lotrak 100 label says cover within two weeks; user unsure they can.
+- **Under the building:** fine. November UV is low, and the floor goes dark once the deck is on (Week 3). West slope covered by the Stage 2 top board and backfill (Weekend 2).
+- **[OPEN RISK FLAG: the South/East/North trenches stay open permanently (MASTER_PLAN §2.3B), so the fabric on the trench floor, faces and ground lips is never covered. Expect UV breakdown there within a season or two (weeds in the trench, loose fibres).]** Proposed fix, awaiting user decision: ~40mm of 10–20mm washed gravel on the trench floor outside the mesh foot (keeps ≥150mm under the -100mm cladding: floor -300 + 40 = -260mm), ~0.2m³ (~0.3t, ~12 × 25kg bags); ground lips covered by the gravel margin or a temporary spadeful of gravel/soil. Vertical trench faces: accept slow degradation, inspect at the annual leaf clear.
+- **@architect:** if accepted, add the trench gravel to MASTER_PLAN §1.1 / §2.3B and a WORKPLAN step after the rodent mesh (Weekend 2).
+
+## 2026-11-14 — West bottom board fitted without site preservative (@foreman)
+- **User:** frost, tin needs >10°C; the bottom board goes in with factory UC3 treatment only. West edge of fabric checked (bed and face OK).
+- **Catch-up:** the board is held only by the pins (no screws), so it lifts straight out. Before Stage 2, lift it, give both courses the 2 coats + end grain indoors (garage/house, room temperature, dry overnight), then refit. Minimum if that slips: end grain on every cut end.
+- **Update (user):** cut ends treated 13 Nov (sunny spell). Still open: the 2 full coats indoors before Stage 2 (optional extra).
+
+## 2026-11-15 — Screw tolerance: pit and beam set out from the beam line; East boundary check (@foreman → @architect)
+- **As built:** screws within ~±50mm (user: ~100mm spread; NMD tolerance ±50mm). The West board ran in at an angle: ~250mm from one screw, ~5cm cladding-to-board at the tight end (≈ board 146mm off the beam). User re-digging the West face.
+- **West board minimum corrected:** 175mm from the beam outer face (not 150mm): wall ledger 47 + outer ledger 47 + ~20mm vent = ~115mm XPS face to board. The MASTER_PLAN "150mm absolute minimum" holds for the open South/East/North trenches only.
+- **East boundary (user, 15 Nov):** the East neighbour wall is a boundary; the 1m is measured to the East cladding. So East beam centre line ≥1166mm from the wall. Cross-check: West board face ~4704mm (min ~4679mm) from the wall.
+- Updated WORKPLAN Week 2 geometry (measure from the beam line) and Weekend 2 new "Plan position" step (best-fit rectangle, ≤40mm per screw, East boundary governs).
+- **[OPEN RISK FLAG: user to measure wall → East screw centres at both ends. If the best-fit East beam centre line can't be held ≥1166mm from the wall within the 40mm per screw allowance, the East cladding falls inside 1m of the boundary.]**
+- **@architect:** add the East boundary to MASTER_PLAN §1.0 Governing Constraint (currently North/South only) and the 175mm West minimum to the clearance line, once the reading is in.
+- **Update (user, 15 Nov):** West board face from the East boundary wall: **North 4706mm ±10 (slab pins), South ~4700mm (soil pin)**. Both above the 4679mm minimum. That leaves a **window for the East beam centre line of 1166mm (boundary) to ~1188mm (South) / ~1194mm (North) from the wall**; beyond that the West gap drops under 175mm. East screw readings still needed.
+- **Correction (user):** North is **4760mm**, not 4706. Board skewed ~60mm over the run (South tight). The South end limits the window: East beam centre line **1166–1188mm** from the wall. Recommended: swing the South end out to ~4740mm (soil pins only, pivot on the last slab pin). Window then 1166–1228mm and the taper drops to ~20mm.
+
+## 2026-11-15 — Retaining boards: North/East second course (@architect → @foreman)
+- **As built (user):** one course of UC3 gravel boards on the West, North and East faces (plan had West only); works well.
+- **After the ring beam:** second course on the North (1 board) and East (2 boards). **3 × 3.6m SGGFHV36 UC3** added to `comms/Jewson_Materials_List.csv` for the next Jewson quote, with the 38mm × 50m masking tape. Not urgent.
+- Updated: MASTER_PLAN §1.1 Earth Retaining Boards (as-built note + quantity).
+- **@foreman:** same treatment as the West: 2 coats of preservative on the soil face, long edges and cuts; board tops never above 0mm. DPC already behind the existing North/East boards (user, 15 Nov); keep ~1.2m of the 450mm roll for the 14 ring beam pads.
+
+## 2026-11-17 — Joedan window & door proposal vs IOW Glass (@strategist → user)
+- Joedan £4,128.47 ex VAT (£4,954.16 inc), cills included, fitting/delivery not stated. IOW Glass £3,450 ex VAT, cills extra, supply only; its 14-day validity has lapsed. Both quoted 4 clerestories (plan: 3). Comparison in `thoughts/glazing_impact_breakdown.md` §13.
+- **Thermal:** a wash (Joedan HTC 23.80 vs IOW 24.25 W/K; ~£1/yr).
+- **Acoustic:** Joedan has no laminated pane (6 SN70/35 / 18 / 4, Rw ~35): neighbour façades −0.7 to −1.9 dB vs IOW; clerestories pass 24–59% of the sound. Breaks the §2.7 "never downgrade" rule unless the clerestories get acoustic lam.
+- **Departures:** West windows are top-hung opening casements (~30% less glass; clash with outward-opening sash and external blinds); door is uPVC, fully glazed, inward-opening, 2D hinges; clerestory frames sized for a 1500 × 350 opening, which doesn't fit the 310mm cut-out with a cill.
+- **User action:** ask Joedan whether fitting/delivery are included and re-quote per §13.5; ask IOW Glass to re-confirm price. MASTER_PLAN unchanged until a supplier is chosen.
+
+## 2026-11-18 — Opening oversize clarified (@architect)
+- **User:** the +10mm on the SIP cut-outs covers NFS's ±10mm production precision; it isn't extra fitting space. An as-built opening can be nominal to nominal +20mm.
+- MASTER_PLAN §1.0a cut-out note and fitting-gap risk flag reworded: frames are set from the measured openings less the fitting gaps, never ordered at nominal blind.
+
+## 2026-11-18 — DPC pads screwed, not stapled (@foreman)
+- **User:** no staple gun. The 14 DPC pads under the ring beam are fixed with 2 × SPAX A2 4 × 40mm (SXTF4040, drop 2) each, one ~10mm in from each pad end, outside the 220mm plate so no head sits on a packer.
+- Updated: WORKPLAN Weekend 2 "DPC pads under the beam"; MASTER_PLAN §1.2 Heavy Ring Beam row. 28 screws come from the 2 boxes of 200 on drop 2 (~264 used by the brackets).
+
+## 2026-11-20 — Drop 2 re-quoted; corrections sent to Jewson (@foreman)
+- **Quote:** `comms/jewson/K8 document Quotation-00447752.pdf`, 3777/1651794 re-issued 20 Nov 2026, expires 9 Dec 2026, £1,159.14 ex VAT. Adds SPAX 6 × 80mm washer-head (SXSS6008, special order 4–7 working days), Raptor 5 × 4m tarp (RAP00612, replaces the Siteworx: fine), masking tape.
+- **Corrections emailed to Carla (user, 20 Nov):** 8mm structural screws came back as washer head (SXSS8014/8010/8016, 1 box each); asked for **countersunk** 8 × 140mm part thread × 5 boxes, 8 × 100mm part thread × 1 box, 8 × 160mm **full thread** × 1 box. Foam came back as 1 × general-purpose; asked for 7 × low-expansion hand-held. PIR support brackets were missing; asked for ~200, galvanised or A2 stainless (user accepts galvanised: low consequence once foamed and decked; deck-edge brackets are already pre-galvanised).
+- **Moved to the Week 3 order:** 3 gravel boards (SGGFHV36, North/East second course), foam gun, Caberdek sub-deck items.
+- **Dropped:** second End Grain Protector tin (1 is enough for the beam and board ends), staples (DPC pads now screwed), Broadfix packers (buy once the plate heights are measured; Screwfix/Toolstation stock them).
+- **Open:** compare the bracket price with GS Products SSWAB41 (£1.36–1.63, stainless); if galvanised is chosen, update the A2 bracket spec in MASTER_PLAN §1.2 and WORKPLAN Weekend 2. Screws ~7 working days: order before Weekend 2.
+- **User action:** measure the 14 top-plate heights (both ends) with the laser to size the packers.
