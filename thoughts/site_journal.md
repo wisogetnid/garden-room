@@ -2215,3 +2215,10 @@
 - **Dropped:** second End Grain Protector tin (1 is enough for the beam and board ends), staples (DPC pads now screwed), Broadfix packers (buy once the plate heights are measured; Screwfix/Toolstation stock them).
 - **Open:** compare the bracket price with GS Products SSWAB41 (£1.36–1.63, stainless); if galvanised is chosen, update the A2 bracket spec in MASTER_PLAN §1.2 and WORKPLAN Weekend 2. Screws ~7 working days: order before Weekend 2.
 - **User action:** measure the 14 top-plate heights (both ends) with the laser to size the packers.
+
+## 2026-11-20 — Remaining cost breakdown updated (@strategist)
+- **User:** ground screws and pit perimeter paid; £9,000 outstanding on the SIPs; £5,000 for windows and door.
+- `research/cost_breakdown_remaining.md` rewritten: **~£32,100 outstanding inc VAT** (range ~£30,000–34,500), down from ~£36,355 on 26 Oct.
+- Floor platform priced from Jewson 3777/1651794 (20 Nov) plus estimates for the corrections emailed to Carla (5 + 1 + 1 boxes of countersunk/full-thread 8mm screws, 7 low-expansion foam, ~200 PIR brackets): ~£2,028 inc for drop 2.
+- **Jewson calibration:** timber −48% vs web (PAJT4712 £2.94/m vs £5.65/m); fixings and PIR at or above web/market. Only timber lines elsewhere cut (~40%).
+- **User action:** replace the correction estimates with the re-quote when it arrives; ask Jewson to quote the Hardie, wood fibre, Fermacell, birch ply, roof PIR and Tyvek (possible ~£1,000–1,500 saving).
