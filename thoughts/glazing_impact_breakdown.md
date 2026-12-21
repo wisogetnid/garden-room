@@ -388,3 +388,90 @@ A **casement** is a window with an opening sash (a frame within the frame) on hi
 7. Profile: BS EN 12608 Class A, replaceable gaskets, Uw per unit.
 
 **Sources:** quote above; [Guardian Glass Digital Selector](https://www.guardianglass.com/content/dam/guardianindustriesholdings/technical-center/europe/architectural/digital-glass-selector/Guardian-Glass-Digital-Selector-EN.pdf) (SN 70/35: 6-16-4 Ar, LT 70%, g 0.35, Ug 1.0); [Saint-Gobain evidence of performance](https://www.saint-gobain-glass.co.uk/wp-content/uploads/techhub/16-003401-PR01%20PB%208-H01-04-EN-01.PDF) (6/16Ar/4 Rw 35 (−1;−5), calculated); [IFT Rosenheim 4/16Ar/4](https://cdn.pressglass.com/wp-content/uploads/2015/05/IFT_Rosenheim_Rw31_4-16Ar-4_en.pdf) (Rw 31 (−2;−5)).
+
+---
+
+## 14. IOW Glass Revised Estimate (30 Nov 2026)
+
+**Source:** `comms/quotes/iow-glass_windows-door_2026-11-30.txt` (emails of 29 and 30 Nov) and `comms/iowglass/IOW_Glass_Tobi_Drawings_and_Hinge_Info_Rev_C.pdf` (IOWG-W-001 Rev C, 27 Nov). **£3,100 ex VAT (£3,720 inc)**, supply and delivery, "best price". The 29 Nov estimate is valid 14 days (to ~13 Dec 2026).
+**Persona:** @strategist. **Status:** **accepted by the user, 30 Nov 2026, with standard glass throughout.** Also accepted as quoted: two hinges, coastal finish, door U-value (undeclared), gasket replaceability (unconfirmed). Open: survey and deposit terms; supply only vs fitting. MASTER_PLAN §2.7 / §7 updated.
+
+### 14.1 What Changed Since §12
+
+| Item | Plan (§2.7) | IOW 24 Oct (§12) | IOW 30 Nov |
+| :--- | :--- | :--- | :--- |
+| Count | 3 clerestories + 2 West + door | 4 + 2 + door | **3 + 2 + door** ✓ |
+| Glass | Acoustic lam inner pane, Rw ≥ 39 | 4 / 18 Ar / 6.8 acoustic lam, Rw 39 (−2;−6) | **Standard low-e / argon / black warm edge; no laminate** ("replacing the acoustic laminated option") |
+| Uw | ~1.5 | ~1.5 (blanket) | **1.42** clerestory, **1.31** West (supplier-advised, to be checked at final sizes) |
+| Cills | Detail open | Excluded | **180mm white cills included.** Overall heights include the 30mm cill: frames **1500 × 270** (×3), **1000 × 970** (×2) |
+| Gaskets | Replaceable | To confirm | **Co-extruded**; replaceability still to confirm |
+| Door | Alu, half-glazed, 900mm leaf, low threshold, 3D hinges, marine finish, 316 hardware | Smart Systems, details open | **Smart Alitherm 400**, white, half-glazed, insulated lower panel, SFS Dynamic 3D hinges, stainless lever/lever, low threshold allowed (reviewed at survey; any change priced first). Ud and coastal finish still to confirm |
+| Fitting | DIY (WORKPLAN Week 7) | Optional | Optional: 1½–2 days, **£1,350–1,800 inc** |
+| Lead time | – | – | 2–3 weeks from approved order and final sizes |
+
+**Against Joedan (§13):** £1,028 ex VAT cheaper, cills now included both sides, and IOW matches the plan on every item except the glass.
+
+### 14.2 Thermal
+
+Supplier Uw (1.42 / 1.31) are at or better than the §12.2 calculation (1.50 / 1.31), so glazing loss drops ~0.1 W/K below the §13 IOW figure (7.75 W/K): **~£61/yr heating, no change worth tracking.** Ug and condensation are unchanged (argon, Low-E, warm edge all still in).
+
+**Daylight:** the clerestory frame drops from 300 to 270mm to make room for the cill, so visible glass is ~1370 × 140mm (**~0.19m² each, −18%** vs §13). The West frames lose 30mm (−~4%).
+
+### 14.3 Acoustic: Standard Glass
+
+Glass taken as 4 / 16 Ar / 4, **Rw 31 (−2;−5)** (IFT Rosenheim, §13 sources) → fitted 29 dB. Same method as §4.
+
+| Façade | Acoustic lam (§12) | Standard glass (30 Nov) | Δ | Window share of sound |
+| :--- | :--- | :--- | :--- | :--- |
+| **East** (2 clerestories), wall 40 / 45 | 39.65 / 43.4 dB | 37.0 / 38.7 dB | **−2.6 / −4.7** | 54% / 79% |
+| **South** (1 clerestory), wall 40 / 45 | 39.75 / 43.8 dB | 37.7 / 39.8 dB | **−2.1 / −4.0** | 45% / 72% |
+| **West** (own house), door Rw 32 | 36.6 dB | 33.85 dB | −2.75 | wall / windows / door 15 / 56 / 29% |
+
+**Reading:** this is the case §4.1 reading 2 and MASTER_PLAN §2.7 rule out ("never downgrade to standard glass"). The clerestories become the **main** sound path at both neighbour façades (half to four-fifths of what gets through). −2 to −5 dB is noticeable (3 dB is clearly audible). It is worse than Joedan (−0.7 to −1.9 dB, §13.3), whose 6/18/4 asymmetric unit is Rw ~35. Secondary point: a laminated inner pane stays in the frame when cracked (kickback, long boards at the West workbench); a standard inner pane drops shards inside, although the outer pane still keeps the weather out.
+
+**East: the dMVHR terminal (user, 30 Nov).** The ComfoAir 70 shares the East façade, and its Dn,e,w is still open (MASTER_PLAN §4.2.1). If the terminal is the weak link, the glass matters less there:
+
+| dMVHR Dn,e,w | East, wall 40: lam → standard | Δ | East, wall 45: lam → standard | Δ |
+| :--- | :--- | :--- | :--- | :--- |
+| 35 dB | 33.9 → 33.1 | −0.9 | 34.7 → 33.7 | −1.0 |
+| 40 dB | 36.9 → 35.4 | −1.6 | 38.6 → 36.4 | −2.1 |
+| 45 dB | 38.6 → 36.4 | −2.2 | 41.2 → 37.8 | −3.4 |
+| 50 dB | 39.3 → 36.8 | −2.5 | 42.6 → 38.4 | −4.2 |
+
+With a weak terminal (~35 dB) the East glass upgrade is worth only ~1 dB; the South façade (no terminal) stays at −2.1 / −4.0 dB. Zehnder's Dn,e,w decides the East.
+
+**Middle option:** acoustic lam on the **3 clerestories only** (the neighbour façades) restores the §12 figures there; the West windows face the house and the door dominates that façade anyway, so standard glass is acceptable there acoustically (impact retention is the only loss). Cost: ask Scott; the clerestory glass is ~0.6m² in total, so the uplift should be small. Fallback: the secondary glazing upgrade path (§8, +8–12 dB per clerestory) later.
+
+### 14.4 Door Hinges (SFS Dynamic 3D, brochure in Rev C)
+
+* Steel / Zamak, zinc + polyester powder coat, **corrosion class 5 to EN 1670 (≥1000h)**: meets the plan's "BS EN 1670 Grade 5" for the hinges. Stainless lever/lever handle: fine, and it can be swapped later if it corrodes (user).
+* Load 160kg on 2 hinges, but SFS's own guidance: doors **over 2000mm high** need a **third (centre) hinge** to compress the gasket. The frame is ~2080mm, so ask for **3 hinges**.
+
+### 14.5 Other Checks
+
+1. **Cill projection:** cills are cut to size (user). Cutting only shortens them, so the one check is that 180mm reaches ≥ ~30mm past the cladding face (96mm outside the SIP face) from wherever the frame sits. Confirm at survey. *Confidence 2/5: cill section not in the pack.*
+2. **Clerestory fit:** 270 frame + 30 cill = 300mm in a 310–320mm as-built opening: fits, with the fitting gap still to agree (MASTER_PLAN §1.0a risk flag).
+3. **Gaskets:** co-extruded; the plan asks for replaceable. Get the answer before ordering (low consequence on fixed lights; a co-ex gasket can usually be cut out and replaced with a push-in one).
+4. **Payment before survey:** the formal quote and an initial payment come before the survey; changes from the survey are agreed before manufacture. Ask for the deposit amount and whether it is refundable if the survey can't confirm the door or threshold.
+5. **Threshold:** IOW may propose a higher weathered threshold at survey. The plan's flush threshold on the planed sole plate at +40mm FFL, with the Aco channel and Flexiseal (§2.7), is the answer to their exposure concern.
+
+### 14.6 Cost
+
+| Route | Inc VAT | vs £5,000 allowance |
+| :--- | ---: | ---: |
+| Supply only, DIY fit (WORKPLAN Week 7), + ~£150 tapes/foam/fixings | ~£3,870 | **−£1,130** |
+| Supply + IOW fitting 1½ days | £5,070 | +£70 |
+| Supply + IOW fitting 2 days | £5,520 | +£520 |
+
+### 14.7 Verdict & Questions for Scott
+
+**IOW is the better package on price and spec, except the glass.** Accept in principle once the user decides the glass (14.3). To put in the formal quotation:
+
+1. **Glass:** price for acoustic lam on the 3 clerestories (or all five), with the declared Rw.
+2. **Door:** 3 hinges; coastal finish spec (Qualicoat Seaside or equivalent); declared Ud; ~800mm clear through the 900mm leaf; threshold detail at +40mm FFL.
+3. Uw per unit at the final sizes; frame fRsi ≥ 0.70; gasket replaceability.
+4. Cill projection past the cladding at survey.
+5. Deposit amount and terms; survey timing (once the SIP walls stand); fitting gaps (MASTER_PLAN §1.0a).
+6. Supply only or fitting (user decision, 14.6).
+
+**Sources:** quote and Rev C pack above; SFS D3D-20-000 datasheet and hinge-load technical sheet (in the Rev C pack); §4 method; [IFT Rosenheim 4/16Ar/4](https://cdn.pressglass.com/wp-content/uploads/2015/05/IFT_Rosenheim_Rw31_4-16Ar-4_en.pdf) (Rw 31 (−2;−5)).

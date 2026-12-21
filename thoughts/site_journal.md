@@ -2222,3 +2222,71 @@
 - Floor platform priced from Jewson 3777/1651794 (20 Nov) plus estimates for the corrections emailed to Carla (5 + 1 + 1 boxes of countersunk/full-thread 8mm screws, 7 low-expansion foam, ~200 PIR brackets): ~£2,028 inc for drop 2.
 - **Jewson calibration:** timber −48% vs web (PAJT4712 £2.94/m vs £5.65/m); fixings and PIR at or above web/market. Only timber lines elsewhere cut (~40%).
 - **User action:** replace the correction estimates with the re-quote when it arrives; ask Jewson to quote the Hardie, wood fibre, Fermacell, birch ply, roof PIR and Tyvek (possible ~£1,000–1,500 saving).
+
+## 2026-11-24 — Drop 2 re-quote checked against the 20 Nov corrections (@foreman → user)
+- **Quote:** `comms/jewson/K8 document Quotation-00447802.pdf`, 3777/1651794 re-issued 23 Nov 2026, expires 9 Dec 2026, **£1,452.75 ex VAT (£1,743.32 inc)**. Line totals add up.
+- **Done:** 8mm screws now SPAX T-Star flat countersunk stainless (SP/4741235 8 × 100, SP/4741236 8 × 140, SP/4741237 8 × 160, special order, price assumes one complete order). General-purpose foam removed. ~200 PIR brackets added: Simpson EC40/2 40 × 40 × 15mm (HWSILB02, £1.28, ~7 working days).
+- **Still wrong:**
+  - 8 × 140mm: **1 box, needs 5** (lamination ~180 + edge joists ~36 + spares). 4 more boxes ≈ £276 ex.
+  - Low-expansion foam: not on the quote. Carla is waiting for supplier pricing (not a stock item); 7 hand-held still to come.
+  - Thread type not stated: 8 × 140 and 8 × 100 must be part thread, 8 × 160 full thread. SP codes are not the SPAX 0257000801405 article number.
+- **Changed without being asked:** 6 × 80mm beam-to-plate screws went from washer head (SXSS6008, £43.54) to flat countersunk (SXTF6080, £30.14). A countersunk head doesn't seat properly in a flat steel bracket hole; keep washer head (MASTER_PLAN / ring-beam-drop-order).
+- **PIR brackets (web check, 24 Nov):** Simpson EC40/2 is 40 × 40 × 15 × 2mm, electro-galvanised steel, 2 countersunk Ø4–4.2mm holes per leg (Jewson HWSILB02 page; Simpson/MKM datasheet; confidence 4). The 4.0mm SPAX fits the hole and the countersunk head seats. 15mm wide is enough for the PIR load, and 40mm legs suit the jig. Galvanised was accepted (20 Nov). Note GS Products SSWAB41 A2 is ~£272 + postage vs £256 here. If galvanised is kept, update the A2 bracket spec in MASTER_PLAN §1.2, floor-frame-material-list and WORKPLAN Weekend 2.
+- **Cost:** with 4 more 8 × 140 boxes and 7 foam (~£10 ex each) drop 2 is ~£1,800 ex / **~£2,160 inc**, ~£130 over the ~£2,028 estimate in `research/cost_breakdown_remaining.md`.
+- **User action:** send Carla the remaining corrections. Brackets and screws take ~7 working days and the quote expires 9 Dec: order as soon as it comes back right. Then update the drop 2 lines in the cost breakdown.
+
+## 2026-11-24 — Carla's reply: SPAX countersunk is full thread only (@foreman → user / @architect)
+- **SPAX Technical (via Carla):** the SPAX countersunk 8mm range is **full thread only**; no partial-thread countersunk. So SP/4741235 (8 × 100) and SP/4741236 (8 × 140) on 3777/1651794 are full thread and don't match MASTER_PLAN §1.2 (lamination: partial thread, 80mm thread) or the corner screws ("clamps the halving"). SP/4741237 8 × 160 full thread is correct.
+- **Recommendation:** switch the lamination screws to the engineer-approved fallback, Swiftfix 8 × 140mm partial thread countersunk A4 (ETA-11/0283), 3 boxes of 100, ~£267 (vs 5 × £69.05 = £345 ex for SPAX). Ask Carla first (Jewson-first rule); Timber Fixings direct if she can't. Corner screws: Swiftfix 8 × 100mm partial thread if available, same order. Using the full-thread SPAX instead would need the engineer's OK (26C070/1 approval was for the partial-thread spec).
+- **Lead times (Carla):** brackets ~7 working days, 8mm SPAX ~5, 6mm washer head ~5 (IBT via DHL). Quote expires 9 Dec.
+- **Pit perimeter order:** wire mesh is in branch; GG300 due into the supplier 24 Nov.
+- **Quote 00447817 in `comms/jewson/` is not ours** (another customer's quote, sent in error). Not used; user to tell Carla and delete it.
+- **@architect:** once the user picks the screw, update MASTER_PLAN §1.2 (Lamination / Corner screws), WORKPLAN Weekend 2 and `research/cost_breakdown_remaining.md`.
+
+## 2026-11-27 — Pit perimeter drop complete (@foreman)
+- **Received (user):** starter track (60mm base rail, 7), GG300 60mm XPS (1 pack of 7), welded mesh (2 rolls). These were the last special orders on 3777/1649640; per the user the drop is complete. Status in `research/suppliers/jewson-pit-perimeter-order.md` §7.
+- **@foreman:** check the base rail hole size (buy 1 more pack of A2 M6 penny washers, Toolstation 29575, if washers are needed on the track), and count the mesh and boards.
+- **No More Digging brackets (user, 27 Nov):** all 14 arrived. The bracket-to-plate bolts have hex socket (Allen key) heads: fine. The supplied bracket-to-beam screws are 6 × 50mm countersunk Pozidriv, as recorded on 30 Oct: not used. SPAX A2 6 × 80mm washer-head (SXSS6008) stays on the Jewson order.
+
+
+## 2026-11-30 — IOW Glass revised estimate assessed (@strategist → user / @architect)
+- **Quote:** £3,100 ex VAT (**£3,720 inc**), supply and delivery, "best price" (30 Nov; 29 Nov estimate £3,250 ex, valid to ~13 Dec). Emails saved to `comms/quotes/iow-glass_windows-door_2026-11-30.txt`; drawings IOWG-W-001 Rev C in `comms/iowglass/`. Assessment in `thoughts/glazing_impact_breakdown.md` §14.
+- **Now matches the plan:** 3 clerestories + 2 West, REHAU TOTAL70 Class A, argon + Low-E + warm edge, Uw 1.42 / 1.31, 180mm cills included (frames 1500 × 270 and 1000 × 970), Smart Alitherm 400 half-glazed door, SFS 3D hinges (EN 1670 class 5), low threshold. £1,028 ex VAT under Joedan.
+- **[OPEN RISK FLAG: acoustic glass dropped.]** The package is standard double glazing, "replacing the acoustic laminated option". That breaks the 10 Oct decision and MASTER_PLAN §2.7 ("never downgrade to standard glass"): neighbour façades −2 to −5 dB, clerestories pass 45–79% of the sound; no impact retention at the workbench. On the East the gap shrinks to ~1–2 dB if the dMVHR terminal's Dn,e,w is ~35–40 (still unknown); the South (no terminal) stays −2 / −4 dB. Middle option: acoustic lam on the 3 clerestories only. User to decide; if standard glass is accepted, log it in `decisions_log.md` and update §2.7.
+- **Other items for the formal quote:** 3 hinges (door ~2080mm > SFS's 2000mm 2-hinge limit); coastal finish; Ud; gasket replaceability; deposit terms (payment before survey). Handle and cills fine (user: handle replaceable; cills cut to size at survey).
+- **Cost:** DIY fit ~£3,870 inc with materials (−£1,130 vs the £5,000 allowance); IOW fitting £5,070–5,520. Cost breakdown note updated; total left at £5,000 until the route is chosen.
+- **User action:** decide the glass and supply-only vs fitting, then reply to Scott with §14.7 before ~13 Dec.
+- **@architect (after acceptance):** MASTER_PLAN §2.7 (supplier, glass, frame sizes with cills, 3 hinges), §7.1/7.2 U-values; @foreman WORKPLAN Week 7 (unit weights drop if standard glass; cill fitting).
+
+## 2026-11-30 — IOW Glass accepted, standard glass (@architect → @foreman / user)
+- **User decision:** accept IOW Glass at £3,100 + VAT (£3,720 inc) with **standard double glazing throughout**. Also accepted as quoted: two door hinges, coastal finish, undeclared door U-value, co-extruded gaskets. Risk flag on the acoustic glass (entry above) closed by the user's decision; logged in `decisions_log.md`.
+- **Updated:** MASTER_PLAN Phase 3 summary, §1.0a opening schedule, §2.7 (supplier, glass, frames 1500 × 270 / 1000 × 970 on 180mm cills, door hardware, schedule rows), §4.2.1 Dn,e,w note, §7.1, §7.2 (glazing 7.66 W/K, HTC 24.16 W/K, 869.8 kWh, ~£60.90/yr). WORKPLAN Phase 3 summary and Week 7 (unit weights, cill fitting). Cost breakdown note.
+- **Still open:** survey timing and deposit terms; supply only vs fitting (asked in the acceptance email); Zehnder Dn,e,w.
+- **@foreman:** Week 7 install assumes DIY; if IOW fits, cut it to the airtight/weather taping round their frames. Measure each opening once the SIPs stand and send the sizes to IOW Glass for the survey.
+
+## 2026-12-02 — IOW Glass payment terms (@strategist → user)
+- **Terms (Scott, 2 Dec):** £1,860 inc (50%) on acceptance of the formal quotation, then the survey; £558 inc (15%) after written approval of the final spec and price, before the manufacturing order; £1,302 inc (35%) on delivery. Saved in `comms/quotes/iow-glass_windows-door_2026-11-30.txt`.
+- **Protection:** if the survey shows the package can't be supplied for £3,100 + VAT, a revised quote follows and the user can take a **full refund** of the 50% (no survey/admin/design deduction). Nothing is ordered before written approval. Supply only vs fitting can be decided after the survey (fitting rates unchanged).
+- **Assessment:** acceptable. The refund covers the main risk (survey changes the package or price). Not covered: the deposit is held from now until the SIPs stand, and a refund if the user withdraws for other reasons. Pay by **credit card** (Consumer Credit Act s75 covers £100–£30,000 purchases) and check the formal quotation repeats the refund clause, the spec agreed 29/30 Nov, and the accepted items (two hinges, standard glass).
+- **User action:** reply to accept; on delivery, inspect the units for damage before paying the 35%.
+
+## 2026-12-10 — Structural screws: Swiftfix A4 ordered; drop 2 split (@architect → @foreman)
+- **Lamination:** Swiftfix 8 × 140mm A4 countersunk TX40, part thread 80mm, ETA-11/0283 (swiftfix.co.uk 91-A4-TXCP-08140), 3 boxes of 100. Exactly the engineer-approved fallback; SPAX countersunk 8mm is full thread only.
+- **Corners:** Swiftfix 8 × 100mm A4 full thread (9047-A4-TX08100-FT), 1 box of 100. Clamp each halving tight before screwing: a full-thread screw holds the joint but doesn't close it, and a part-thread 8 × 100mm wouldn't clamp a 62.5mm top half either.
+- **Internal beam ends:** SPAX 8 × 160mm A2 full thread (Jewson SP/4741237). Swiftfix's 8 × 160mm is part thread (thread only in the ring beam), so not used.
+- **Order:** Jewson couldn't source Swiftfix (Jewson-first rule satisfied). Bought direct: £329.80 + £10 delivery + VAT = **£407.76 inc**, incl. 10 TX40 bits. £73 inc less than the SPAX 8 × 140 / 8 × 100mm lines.
+- **Drop 2 (Jewson 3777/1651794, 10 Dec, `comms/jewson/quotes/K8 document Quotation-00448011.pdf`):** £664.19 ex (£797.04 inc). PIR boards, PIR brackets (EC40/2), deck-edge brackets (EA664/2), one 4 × 40mm box and the second Ronseal tin removed; insulation and sub-deck become **drop 3** (early 2027, `research/suppliers/drop-3-insulation-deck-order.md`). Two deliveries, timber + tarp first.
+- **End-grain preservative:** one 750ml tin (in hand) covers ~0.85m² of cut faces × 2 coats; MASTER_PLAN §1.2 now says 1 tin.
+- **Updated:** MASTER_PLAN §1.2 (Lamination, Corner, Internal Beam End screws, preservative), WORKPLAN Weekend 2 (cut list early start, Swiftfix, clamp-first corners, T40 test), `decisions_log.md` (new Structural Screws entry; SPAX lamination moved to Replaced), `research/suppliers/ring-beam-drop-order.md` (status), `research/cost_breakdown_remaining.md` §3 (floor platform ~£2,545, total ~£32,150).
+
+## 2026-12-12 — Pit perimeter (drop 1) invoices closed (@strategist → user)
+- **Credits (Carla, 7 Dec):** 3777/00177106, /00177104, /00177094 = **£19.35 ex (£23.22 inc)**: the £9.35 price differences and two extra fuel surcharges. A £0.00 credit (00177093) and £0.00 invoice (00177101) cancel each other. Net £677.73 ex VAT, as quoted. Correction to the 5 Dec check: drop 1 had three fuel surcharges, not four (the 27 Nov invoice had none); the £19.35 claimed was right.
+- **User action:** pay **£813.27** (statement £836.49 − £23.22) by 28 Dec 2026, reference VOGT002. Detail in `research/suppliers/jewson-pit-perimeter-order.md` §7.
+
+## 2026-12-19 — Drop 2 received; IOW Glass formal quote QU-0334 (@foreman / @strategist → user)
+- **Drop 2:** both deliveries received (user). Damage claim on the timber sent to Carla (photos `comms/jewson/damaged-timber_1–3.jpg`); outcome pending.
+- **IOW Glass QU-0334** (`comms/iowglass/Quote QU0334.pdf`, with `IOW_Glass_T&Cs(consumer)_2026.pdf`): £3,100 ex (£3,720 inc); spec, 50/15/35 payments and the full-refund clause match 30 Nov / 2 Dec, and the quote's project terms override the T&Cs (which call the initial payment non-refundable). Assessed fair.
+- **Before accepting:** the quote is dated 2 Dec and **expired 16 Dec**: get Scott to confirm or re-issue. Payment is **bank transfer only** (no s75 card cover): ask about card; otherwise confirm the bank details by phone on a known number before paying £1,860.
+- **T&Cs notes:** risk passes on delivery (supply only: store the units dry and secure); IOW's 10-year workmanship guarantee covers their installation only; manufacturer warranties need regular cleaning in coastal conditions.
+- **@foreman — next:** cut the 12 ring beam plies, mark the 14 bracket centrelines and seal every cut end (WORKPLAN Weekend 2, early start). Test a T40 bit in a SPAX 8 × 160mm and a TX40 in a Swiftfix before Weekend 2. Keep all timber stacked on bearers, stickered and tarped (UC2). Internal beam plies and joists wait for the as-built ring beam.
+- **@architect — open for drop 3:** MASTER_PLAN §1.2 still specifies a single 125mm PIR board and A2 SSWAB41 brackets; the Jewson route is Recticel 100 + 25mm and galvanised EC40/2 (accepted 20 Nov). Update §1.2, `floor-frame-material-list.md` and WORKPLAN Weekend 2 when drop 3 is ordered. Deck-edge bracket fixing left open (user, 19 Dec).

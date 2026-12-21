@@ -1,5 +1,10 @@
 # Ring Beam & Floor Frame Drop (Weekend 2)
 
+**Status (19 Dec 2026): ordered and received.** This file is the October planning list; what was actually bought:
+- **Jewson drop 2**, quote 3777/1651794 (10 Dec 2026, `comms/jewson/quotes/K8 document Quotation-00448011.pdf`): £664.19 ex VAT (£797.04 inc). PAJT4712 128.4m (6 × 5.4, 12 × 3.6, 11 × 4.8m), SPAX A2 4 × 40mm (1 box), square twist nails (7 bags), SPAX A2 washer-head 6 × 100mm and 6 × 80mm (1 box each), SPAX 8 × 160mm full thread (SP/4741237, 1 box of 50), 5 × 4m tarp, masking tape. Two deliveries (timber + tarp first); both received. Damage claim on the timber sent to Jewson (photos `comms/jewson/damaged-timber_1–3.jpg`).
+- **Swiftfix** (swiftfix.co.uk): 3 × 100 8 × 140mm A4 part thread (91-A4-TXCP-08140), 1 × 100 8 × 100mm A4 full thread (9047-A4-TX08100-FT), 10 TX40 bits. £339.80 ex VAT incl. £10 delivery (£407.76 inc).
+- **Moved to drop 3** (insulation & deck, early 2027, `drop-3-insulation-deck-order.md`): the PIR, PIR brackets, deck-edge brackets, foam. **Not reordered:** the second Ronseal tin (one in hand).
+
 **Scope (as of 26 Oct 2026):** everything for `WORKPLAN.md` Weekend 2 from the ring beam up to the 0mm line: the laminated ring beam, the two internal beams, the joists and hangers, and the 125mm PIR on its brackets (MASTER_PLAN §1.2, §1.2.2). Detail and earlier price checks: `ring-beam-material-list.md` and `floor-frame-material-list.md`.
 
 **Already covered elsewhere:**
@@ -38,7 +43,7 @@
 | 8.0 × 160mm fully threaded countersunk T40, ETA for inclined joints, A4 or C4/C5 coating (Eurotec KonstruX, SFS/Heco HT, Rothoblaas VGZ) | 10 | Same supplier if stocked | ~£30–50 | 2 per internal beam end + 2 spare |
 | | | | **~£340–500** + postage | |
 
-The supplier choice is still open (MASTER_PLAN §1.2). Order early: this is the long-lead item for Weekend 2.
+**Closed (10 Dec 2026):** Swiftfix A4 for the 8 × 140mm and 8 × 100mm, SPAX A2 for the 8 × 160mm (see Status above and MASTER_PLAN §1.2).
 
 ## 3. Island Trade Counters and Mail Order
 

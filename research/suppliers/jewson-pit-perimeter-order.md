@@ -157,7 +157,16 @@ Source PDFs: `comms/quotes/K8 document Quotation-00447205.pdf` (Drop 1) and `com
 
 **Delivery status (user, 30 Oct 2026):**
 - **Received:** all Toolstation and Screwfix items, and the 10 road form pins.
-- **Outstanding:** the Jewson drop (quote 3777/1649640), and the first Ronseal End Grain Protector tin (LDR37334; the second tin is on the ring beam drop).
+- **Outstanding:** the Jewson drop (quote 3777/1649640), and the first Ronseal End Grain Protector tin (LDR37334; the second tin is on the ring beam drop). *Update: the tin came on 7 Nov; the second tin was dropped from the ring beam order (one is enough).*
+
+**Delivery status (user, 27 Nov 2026):**
+- **Received:** the three special orders: 60mm base rail (7), GG300 60mm (1 pack of 7), welded mesh (2 rolls). Per the user, this completes the Jewson drop; the other lines aren't recorded individually as received.
+- **Check on site:** base rail hole size (washer needed under the 4 × 45mm head? Only ~15 spare M6 washers); base rail has no drip bead, as ordered; GG300 is the rebated board.
+
+**Invoices and credits (closed, 12 Dec 2026):** source `comms/jewson/invoices/drop-1_corrected.pdf`.
+- **Invoiced:** 0173/08054090 (5 Nov, Newport Trafalgar Rd: SPAX 6 × 100 / 6 × 140mm), 0175/08034319 (7 Nov, Sandown: the Ronseal tin, now delivered), 3777/00174851 (9 Nov, main drop), 3777/00176387 (27 Nov, special orders, no fuel surcharge). £697.08 ex VAT (£836.49 inc): £19.35 over the quote (price differences £9.35 on SXSS6010/6014, SXTF4045, RAP00611; two extra fuel surcharges £10).
+- **Credited (7 Dec, Carla):** 3777/00177106 £10.89 ex, 3777/00177104 £3.46 ex, 3777/00177094 £5.00 ex = **£19.35 ex (£23.22 inc)**. The £0.00 credit 3777/00177093 and £0.00 invoice 3777/00177101 cancel each other (a quantity credit corrected to value only).
+- **Net:** £677.73 ex VAT, as quoted (one fuel surcharge). **To pay: £813.27** (statement £836.49 − £23.22), due by 28 Dec 2026, reference VOGT002.
 
 **Still to borrow:**
 - West slab section (~2.2m): SDS drill + 18mm bit (~250mm+ working length), borrowed from a neighbour. Pins are driven full length through the slab into the clay; no resin, no cut pins.

@@ -17,21 +17,12 @@ The decisions the build follows now, one entry per topic, oldest first. Each dat
 **Result:** No DIY sole plate, wall erection or roof lift. The temporary membrane comes off each face before the wood fibre (walls) or PIR (roof) goes on.
 **[OPEN RISK FLAG]:** the temporary membrane has a UV limit and lets water through on a 1:60 roof. Do the roof first after the hold.
 
-## [2026-10-10] - Windows: Acoustic Double Glazing in uPVC Frames
-**Decision:** The fixed windows are acoustic double glazing (laminated inner pane, glass Rw ≥ 39 dB) in uPVC frames (white, or heat-reflective on the West). This replaces triple glazing in aluminium.
-**Why:** Triple-glazed quotes came to ~£10k. The building is exempt from Building Regs, so no glazing U-value limit applies. Noise towards the neighbour rises by ≤0.6 dB.
-**Result:** Saves roughly £1–2k. The heating cost difference is small. Details in `thoughts/glazing_impact_breakdown.md`.
-
 ## [2026-10-10] - Door: Single 900mm Leaf, Half-Glazed Aluminium
 **Decision:** Thermally broken marine aluminium door with a single 900mm leaf (~800mm clear opening). Standard double glazing in the top half, insulated panel below, plus a full seal set. The frame is fitted with movement gaps, fixings in the side jambs only, and adjustable hardware, so small foundation movement is taken up by adjusting the door rather than straining the frame.
 **Why:** On a 1.5-leaf door, the joint between the two leaves was the worst path for air and sound. The door faces the user's own house, so it doesn't need acoustic glass. Half-glazing cuts West summer sun through the door from ~510W to ~215W at peak. The user confirmed the machines fit through.
 
 ## [2026-10-10] - West Front: Even Spacing
 **Decision:** Door at the South end and two 1000mm windows, with equal piers between them. The door's mid-rail lines up with the window sills (~1080mm above the floor). The inner piers sit over ground screws P07 and P11, so the loads at the window and door sides go straight down into the foundation.
-
-## [2026-10-11] - Lamination Screws: SPAX First, Swiftfix as Backup
-**Decision:** SPAX 8 × 140mm A2 T40 screws laminate the ring beam. Swiftfix 8 × 140mm A4 (ETA-11/0283) is the backup. The engineer approved 8 × 140mm stainless screws at 150mm staggered spacing instead of M10 bolts at up to 450mm (26C070/1).
-**Open:** SPAX UK supply, price and Isle of Wight delivery. Order Swiftfix if SPAX can't deliver in time for Weekend 2.
 
 ## [2026-10-11] - Ring Beam: Full-Length Plies, Halved Corners
 **Decision:** Every ring beam ply is one full length, with no butt joints. The corners are halved (141 × 62.5mm), with the East/West beams underneath, and each corner gets 4 × 8 × 100mm stainless screws. Every cut face gets end-grain preservative.
@@ -90,12 +81,24 @@ The decisions the build follows now, one entry per topic, oldest first. Each dat
 **Why:** A 2.5kW wall head needs ~450mm of solid wall below the ceiling and ~750–850mm of width. No other wall had that much space. The North window gave little light (daylight factor ~3.1% → ~2.8%, still above 2%).
 **Result:** 5 fixed windows (2 West, 3 clerestories). Heating ~£62/yr. A solid wall now faces the North neighbour instead of glass. NFS sign-off pack v4 (11 Nov) shows the change. The Lawful Development Certificate drawings still show the window; the building stays lawful under Class E, but no longer matches that elevation exactly.
 
+## [2026-11-30] - Windows & Door: IOW Glass, Standard Double Glazing
+**Decision:** IOW Glass supplies the five fixed windows and the door for £3,100 + VAT (£3,720 inc), delivered: REHAU TOTAL70 white uPVC with 180mm cills, **standard Low-E / argon / warm-edge double glazing (no acoustic laminate)**, and a Smart Alitherm 400 half-glazed door with SFS 3D hinges. Accepted as quoted: two hinges, the coastal finish, the door U-value (not declared) and co-extruded gaskets (replaceability unconfirmed). Supply only or IOW fitting is decided after the survey.
+**Why:** Best price and closest match to the spec (£1,028 ex VAT under Joedan). Standard glass costs ~2–4 dB at the neighbour façades (East ~1–2 dB if the dMVHR terminal is the weak link); the user accepts that, with secondary glazing in the clerestory reveals as the remedy.
+**Result:** Heating ~£61/yr (Uw 1.42 / 1.31). Details in `thoughts/glazing_impact_breakdown.md` §14.
+
+## [2026-12-10] - Structural Screws: Swiftfix A4 for Lamination and Corners, SPAX for Beam Ends
+**Decision:** The ring beam and internal beams are laminated with **Swiftfix 8 × 140mm A4 countersunk TX40, part thread (80mm), ETA-11/0283** (3 boxes of 100). The halved corners take **Swiftfix 8 × 100mm A4 full thread** (1 box of 100), with each halving clamped tight before screwing. The internal beam ends keep **SPAX 8 × 160mm A2 full thread** (Jewson SP/4741237). Ordered direct from swiftfix.co.uk (£407.76 inc, incl. 10 TX40 bits and £10 delivery); Jewson couldn't source Swiftfix.
+**Why:** SPAX's 8mm countersunk range is full thread only, and 26C070/1 approved the part-thread lamination screw; Swiftfix A4 is the engineer-approved alternative. It also has a plain TX40 drive (the user's rule: plain Torx only) and cost £73 less than the SPAX lines. A part-thread 8 × 100mm wouldn't clamp the 62.5mm halving either. Swiftfix's 8 × 160mm is part thread, so it can't serve the beam ends.
+
 ## Replaced Decisions
 - **Concrete slab, dry moat and flush slab with Compacfoam plinth (May–Jul 2026):** replaced by ground screws and a timber ring beam.
 - **2000mm door height and 1200 × 1000mm West windows (May 2026):** replaced by the current opening sizes in MASTER_PLAN §1.0a.
 - **Heat-loss figures from before October 2026:** see MASTER_PLAN §7.2 for current figures.
 - **Blauberg Vento ventilation unit:** replaced by the Zehnder ComfoAir 70.
-- **Triple glazing and aluminium window frames:** replaced by acoustic double glazing in uPVC.
+- **Triple glazing and aluminium window frames:** replaced by acoustic double glazing in uPVC (10 Oct 2026).
+- **Acoustic laminated double glazing (D-AC, Rw ≥ 39):** replaced by standard double glazing (30 Nov 2026).
+- **Joedan windows and door:** IOW Glass chosen (30 Nov 2026).
+- **SPAX 8 × 140mm A2 lamination screws (11 Oct 2026):** replaced by Swiftfix A4 (10 Dec 2026); SPAX countersunk 8mm is full thread only.
 - **1.5-leaf door and full-glazed door:** replaced by the single 900mm half-glazed leaf.
 - **T-halved internal beams, beam hangers and twin joists:** replaced by angled screws and single joists.
 - **Sister joists under machines:** dropped. Single joists throughout.
