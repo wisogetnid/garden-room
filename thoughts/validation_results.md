@@ -1,4 +1,46 @@
 # Validation Results: Master Plan vs Tests
+
+## Run 2026-12-29 — Internal beam ends: NMD brackets only (@strategist)
+| Check | Result | Notes |
+| :--- | :--- | :--- |
+| Red Line | **Pass** | No envelope change; joint is below the floor PIR line. |
+| Weather-Tight | **Pass** | No new exposed fixings or cut faces (no rebates, no pockets). |
+| Sequence | **Pass** | Brackets are in (as built); ends flush and middles packed before the joists; edge joist ends trimmed or rebated at hanging. |
+| Decisions log | **Pass** | Matches the new 29 Dec Internal Beam Ends entry; Structural Screws entry and Replaced list updated; no leftover 8 × 160mm or inclined-screw spec in MASTER_PLAN or WORKPLAN. |
+| Lint | **Pass** | End screw row removed rather than left without a quantity; metric units. |
+
+**Gaps:** 26C070/1 hanger departure stays flagged (the ends now bear directly on the ring beam screw plates, ~100mm, so the load path no longer relies on a hanging connection).
+
+## Run 2026-12-28 — West tilt-and-turn window (@strategist)
+| Check | Result | Notes |
+| :--- | :--- | :--- |
+| Red Line | **Pass** | Same 1010 × 1010mm opening, frame and tapes; Uw ~1.4 estimated (+~0.1 W/K), noted in §7.1. |
+| Weather-Tight | **Pass** | No sequence change; install still in Week 7 with the other units. |
+| Sequence | **Pass** | Sash operation checked before foam tape and Tescon Vana (WORKPLAN Week 7). |
+| Decisions log | **Pass** | Matches the 28 Dec entry; price, payments and allowance consistent across MASTER_PLAN §2.7 and the cost breakdown. |
+| Lint | **Pass** | West window row split into fixed and tilt-and-turn, quantities populated. |
+
+**Gaps:** which window and handing (survey); declared Uw at final size; drawings IOWG-W-001 Rev C still show all-fixed until IOW reissue.
+
+## Run 2026-12-26 — No external insulation, 100mm floor PIR (@strategist)
+**Blueprint Version:** `MASTER_PLAN.md` v1.2, `WORKPLAN.md` as synced the same day. Checked against `thoughts/decisions_log.md` and the AGENTS.md §4 tests.
+
+| Check | Result | Notes |
+| :--- | :--- | :--- |
+| Red Line | **Pass (accepted bridge)** | Wall SIP meets the floor PIR through the sole plate and ring beam: bare timber face, ~1 W/K, counted in §7.2. Roof junction unchanged. |
+| Weather-Tight | **Pass** | Each wall face is stripped, Tyvek'd and trimmed in one session; nothing (wood fibre) needs keeping dry in between. Roof stays first after the hold. |
+| Sequence | **Pass** | Batten lines + preservative → mesh → West ledger → top board (Weekend 2); Tyvek + trim (Week 6); cores and dMVHR pipe before cladding (Week 7); battens on hold until NFS capacity data; flashing before the bottom West plank (Week 8). |
+| Decisions log | **Pass** | Matches the 26 Dec entry. UC2 ring beam kept (preservative coat only). All new screws plain Torx (SPAX T20/T30, A2/A4 Torx). Swiftfix first for the batten screws; Jewson first for the flashing. Footprint core unchanged (3408 × 4924mm). |
+| Lint | **Pass** | Material tables keep the 5 columns with quantities; metric units. |
+
+**Gaps (open, not blocking Weekend 2):**
+1. ~~Batten anchorage in the 11mm OSB~~: closed by the user (timber splines every ~1200mm must suffice; no pull-out test).
+2. NFS wrap as the permanent membrane: unanswered; Tyvek stays specified until then.
+3. Rodent mesh width: ~445mm needed from a 450mm strip. Measure the pit depth per face; shorten the foot (≥100mm) if needed.
+4. West plinth band cover: open question (aluminium flashing proposed); check against the Hardie VL starter strip before ordering.
+5. IOW Glass cills: sized at their survey after SIP erection (no action). Zehnder build-out: optional heads-up.
+
+## Run 2026-08-22 (superseded)
 **Run Date:** 2026-08-22
 **Agent:** @strategist
 **Blueprint Version:** `MASTER_PLAN.md` (v1.1 - SIPs Structural Execution)
