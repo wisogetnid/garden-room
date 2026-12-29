@@ -2,7 +2,7 @@
 layout: home
 ---
 
-Welcome to the Cowes Garden Room Project documentation site. This site hosts our high-fidelity Standard Operating Procedures (SOPs) for a Passivhaus inspired garden room construction in Cowes, UK.
+Welcome to the Cowes Garden Room Project documentation site. This site hosts our high-fidelity Standard Operating Procedures (SOPs) for a well-insulated, airtight SIP garden workshop in Cowes, UK.
 
 > ⚠️ **Warning:** This content is still a work in progress and things will change as we go. Should mostly be details though.
 

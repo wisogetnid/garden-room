@@ -2,7 +2,7 @@
 
 **Scope (as of 18 Oct 2026):** the floor infill between the ring beam and the internal beams (MASTER_PLAN §1.2 Floor Joists / Primary Insulation, §3.1 Floor Diaphragm Tie). Built in WORKPLAN Weekend 2.
 - **Layout:** single joists, 10 lines per bay at ~342mm centres. That gives 295mm clear pockets, so each 1200mm PIR board rips into four strips. There are three bays of ~1453mm clear (N–S) × 3126mm (E–W).
-- **Insulation:** 125mm PIR at full joist depth, flush top and bottom, resting on small stainless angle brackets screwed to the joist sides from above.
+- **Insulation:** 125mm PIR at full joist depth, flush top and bottom, resting on small stainless angle brackets screwed to the joist sides from above. **Superseded (26 Dec 2026):** 100mm PIR, flush with the joist undersides under a 25mm sealed air gap; order from `drop-3-insulation-deck-order.md`, not this list.
 
 **Not on this list:**
 - **Ring beam, internal beams and their screws:** see `ring-beam-material-list.md`. The 8 × 100mm screws for the edge joists come in the same box of 50 as the corner screws.

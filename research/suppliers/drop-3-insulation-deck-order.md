@@ -1,6 +1,6 @@
 # Drop 3: Floor Insulation & Sub-Deck (early 2027)
 
-**Status (19 Dec 2026):** list only, not yet quoted. Order through the Jewson Newport rep (Carla, branch3777@jewson.co.uk) first. Needed for WORKPLAN Weekend 2 (PIR) and Week 3 (Caberdek), after the ring beam and joists stand.
+**Status (26 Dec 2026):** list only, not yet quoted. Floor PIR cut to 100mm (user decision, 26 Dec 2026): the 25mm layer is off the list. Order through the Jewson Newport rep (Carla, branch3777@jewson.co.uk) first. Needed for WORKPLAN Weekend 2 (PIR) and Week 3 (Caberdek), after the ring beam and joists stand.
 
 **Origin:** these lines were on Jewson quote 3777/1651794 up to the 9 Dec 2026 version (`comms/jewson/quotes/K8 document Quotation-00447999.pdf`) and were moved out of drop 2 on 10 Dec 2026, because the insulation and deck aren't needed until early 2027. The sub-deck lines come from the Week 3 order in `research/cost_breakdown_remaining.md` §3.
 
@@ -13,13 +13,12 @@
 | Item | Jewson code | Qty | Unit price | Line total | Use |
 | :--- | :--- | ---: | ---: | ---: | :--- |
 | Recticel Eurothane GP 2400 × 1200 × 100mm | IRESR100 | 5 sheets | £44.18 | £220.90 | Floor PIR, ripped into 4 strips per board |
-| Recticel Eurothane GP 2400 × 1200 × 25mm | IRESR025 | 5 sheets | £18.72 | £93.60 | Second layer to make 125mm (125mm not available) |
 | Simpson EC40/2 angle bracket 40 × 40 × 15 × 2mm, galvanised (special order, ~7 working days) | HWSILB02 | 200 | £1.28 | £256.00 | PIR support, 3 per side per pocket + piece ends |
 | SPAX A2 4.0 × 40mm countersunk T20, box of 200 | SXTF4040 | 1 box | £25.65 | £25.65 | PIR brackets (1 per bracket) |
-| Low-expansion PU foam 750ml, hand-held | ask the branch | 7 | ~£10 (estimate) | ~£70 | PIR edges and butt joints (6) + lower XPS strip (1) |
-| | | | **Subtotal** | **~£666** | |
+| Low-expansion PU foam 750ml, hand-held | ask the branch | 5 | ~£10 (estimate) | ~£50 | PIR edges and butt joints (the lower XPS strip is dropped) |
+| | | | **Subtotal** | **~£553** | |
 
-**[OPEN: spec mismatch to settle before ordering.]** MASTER_PLAN §1.2 still specifies a single 125mm board and A2 stainless brackets (GS Products SSWAB41). The Jewson route is 100 + 25mm (RD 4.50 + 1.10 = 5.60 m²K/W vs ~5.68) and galvanised EC40/2 brackets (galvanised accepted by the user, 20 Nov 2026). Update §1.2, `floor-frame-material-list.md` and WORKPLAN Weekend 2 when this is ordered.
+**[OPEN: bracket mismatch to settle before ordering.]** MASTER_PLAN §1.2 now specifies 100mm PIR (26 Dec 2026) but still lists A2 stainless brackets (GS Products SSWAB41). The Jewson route is galvanised EC40/2 brackets (galvanised accepted by the user, 20 Nov 2026). Update §1.2, `floor-frame-material-list.md` and WORKPLAN Weekend 2 when this is ordered. The bracket height (flush with the joist underside, 125mm jig) doesn't change with the thinner board.
 
 ## 2. Sub-Deck (WORKPLAN Week 3, MASTER_PLAN §1.2 Sub-Deck)
 
@@ -32,7 +31,7 @@
 | Simpson EA664/2 angle bracket 60 × 60 × 40 × 2mm | HA6642C5 | 32 | £2.09 | £66.88 | Deck edge on the South/North ring beams, 2 per bay side |
 | | | | **Subtotal** | **~£375** | |
 
-**[OPEN: deck-edge bracket fixing.]** MASTER_PLAN §1.2 only says "screwed to the ring beam inner face". Candidates: SPAX A2 4 × 40mm (add a box) or the square twist nails left from drop 2. User decision, later.
+**[OPEN: deck-edge bracket fixing.]** MASTER_PLAN §1.2 only says "screwed to the ring beam inner face". Candidates: SPAX A2 4 × 40mm or the square twist nails left from drop 2. User decision, later. **4 × 40mm count (27 Dec 2026):** the DPC pads were stapled, so drop 2's SXTF4040 box (mis-picked as Pozi YELLOX 4 × 35mm; swap pending) now covers the ~64 deck-edge bracket screws plus spare for the 200 PIR brackets. This drop's box covers the PIR brackets one-for-one, with no spare. The ~100 spare SXTF4045 (4 × 45mm) are already earmarked for the rodent mesh and bug mesh trim.
 
 ## 3. Also on This Drop
 
@@ -45,7 +44,7 @@
 
 | Block | Ex VAT | Inc VAT |
 | :--- | ---: | ---: |
-| Floor insulation | ~£666 | ~£799 |
+| Floor insulation | ~£553 | ~£663 |
 | Sub-deck | ~£375 | ~£450 |
 | Gravel boards + fuel | ~£29 | ~£35 |
-| **Total** | **~£1,070** | **~£1,284** |
+| **Total** | **~£957** | **~£1,148** |
