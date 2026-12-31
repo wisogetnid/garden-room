@@ -49,7 +49,7 @@ The decisions the build follows now, one entry per topic, oldest first. Each dat
 **Why:** The fixing band it replaces could only be fitted from below, and the 175mm void is too tight to work in.
 
 ## [2026-10-18] - Floor Tie: Edge-Joist Screws and Glued Deck, No Straps
-**Decision:** No restraint straps and no strutting. The East/West ring beams are tied into the floor in two ways: (1) the edge joists are screwed to the ring beam with 8 × 140mm stainless screws at 300mm; (2) the Caberdek is glued at every joint and screwed into every joist, and the birch ply is glued on top.
+**Decision:** No restraint straps and no strutting. The East/West ring beams are tied into the floor in two ways: (1) the edge joists are screwed to the ring beam with 8 × 140mm stainless screws, **4 per piece** (31 Dec 2026, was 300mm centres; the ring beam was already dense with lamination screws, and the sole plate fixings are still to come); (2) the Caberdek is glued at every joint and screwed into every joist, and the birch ply is glued on top.
 **Why:** Straps under the joists can't be fitted in the 175mm void. Straps on top would need noggins that cut up the PIR.
 **Result:** Every PIR gap stays clear from end to end.
 **[OPEN RISK FLAG]:** this departs from the strap and strutting notes in 26C070/1 without engineer review.
