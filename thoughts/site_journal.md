@@ -2441,3 +2441,16 @@
 - **Updated:** MASTER_PLAN §1.2 Floor Joists (edge lines), §3.1 Floor Diaphragm Tie (text, flag, count 24); WORKPLAN Weekend 2 (as built, screw marks for NFS and deck); decisions_log Floor Tie entry.
 - **@strategist check:** Red Line unchanged (the edge joists sit inside the ring beam, and the PIR seals to them). Weather-Tight unchanged. Sequence: screw marks go on the outer face before the Tyvek and NFS, and the deck screws miss the top screws. Lint OK.
 - **@foreman — next:** hang the 8 inner lines per bay in the SAE hangers (spacer ~295mm, last pocket against the West edge joist takes any build-up). Put the screw marks on the outer face before NFS arrive.
+
+## 2026-12-31 — Swiftfix leftovers (@strategist → user)
+- **Stock (user):** ring beam, internal beams and edge joists done. Left: ~35 × 8 × 140mm (opened box) + 1 unopened box of 100; ~84 × 8 × 100mm (opened box, 16 used at the corners). No further use planned for either size in MASTER_PLAN/WORKPLAN.
+- **Swiftfix returns (swiftfix.co.uk/pages/returns, not checked live):** within 14 days of receipt: refund less 15% handling. 14–30 days: credit note less 10%, original delivery not refunded. Original packaging, resaleable, return postage at the customer's cost; special orders excluded.
+- **Advice:** return the unopened 8 × 140mm box. Received ~11 Dec, so it's in the 14–30 day band: credit note (~£96 inc on a ~£107 box), deadline ~10 Jan 2027. Usable against the A4 batten screws (Swiftfix first). Keep the 35 opened 8 × 140mm and the opened 8 × 100mm box as spares; nothing more to order from Swiftfix for the structure.
+- **Fixed:** `research/suppliers/floor-frame-material-list.md` still said 8 × 100mm / 300mm centres for the edge joists; now 4 × 8 × 140mm per piece.
+- **NE corner, empty lamination screw hole (user, 31 Dec):** the outer-face screw backed out for the bracket left an ~8mm hole into untreated core. To fill: clean it out, two doses of end-grain preservative, then plug the outer ~30–40mm only (glued 8mm hardwood dowel, or exterior PU sealant), flush with the face for the mesh and Tyvek. Durability only; no strength issue.
+
+## 2027-01-02 — Floor PIR cut plan to the as-built pockets (@architect → @foreman)
+- **Board:** Recticel Eurothane GP 2400 × 1200 × 100mm (Jewson IRESR100, datasheet `comms/jewson/quotes/eurothane-gp_insulation.pdf`), 5 on drop 3.
+- **Strips ~290mm, not 293mm:** rip to the narrowest measured pocket less ~5mm (as-built pockets ~295mm). That leaves clearance past bowed joists and a foam gap. A last pocket over ~300mm gets a wider strip: 3 × 290 + 1 × up to ~320mm from one board.
+- **Cut plan:** 20 single-piece pockets (all 9 Centre, 11 North/South) and 7 two-piece North/South pockets (~970mm offcut + ~450–460mm cut from a Centre offcut). ~39m of strip used, ~9m left over. That's the minimum: 4 boards give only 38.4m.
+- **Updated:** MASTER_PLAN §1.2 Primary Insulation row; WORKPLAN insulation step.

@@ -57,7 +57,7 @@
 | SPAX A2 washer-head 6 × 80mm (SXSS6008) | ~£55 | £43.54 | −21% |
 | SPAX A2 4 × 40mm, box of 200 (SXTF4040) | £25.19 | £25.65 | +2% |
 | Square twist nails 30 × 3.75mm, 0.5kg | ~£5 | £6.89 | +38% |
-| Eurothane GP PIR (100 + 25mm per 125mm) | £45–90 (125mm, mail order) | £62.90 | market rate |
+| Eurothane GP PIR 100mm (IRESR100; quoted 4 Nov as 100 + 25mm per 125mm at £62.90) | £45–90 (125mm, mail order) | £44.18 | market rate |
 
 **Applied:** the branch discount is large on **timber** (−48% here, ~−32% on the pit drop stock lines) and absent on fixings and insulation. Timber lines elsewhere (battens, kerb timber) are cut by ~40%; all other estimate lines are unchanged. Bulky special orders came in over the estimate on the pit drop (XPS ~2×), so no discount is assumed for special orders.
 
